@@ -1,6 +1,8 @@
-# Hi 👋 I'm Shreya Pandey 
-<br/>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b35,100:0d1117&height=220&section=header&text=Shreya%20Pandey&fontSize=68&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Machine%20Learning%20Engineer&descAlignY=57&descSize=19&descColor=8b949e" width="100%"/>
+
+<br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=1800&pause=600&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=50&lines=Building+Real-Time+Voice+AI+Pipelines...;Designing+Agentic+RAG+Systems...;Orchestrating+LLMs+at+Production+Scale...;Machine+Learning+%7C+LLM+Systems+%7C+AI+Engineering...;Designing+Multi-Step+Reasoning+Chains+with+LLMs...;Building+Tool-Calling+Agents+that+Actually+Work...;Multi-Provider+LLM+Routing+%26+Model+Orchestration...;Implementing+Hybrid+Search+%2B+Semantic+Re-Ranking...;Engineering+Swarm+Intelligence+with+Multi-Agents...;Benchmarking+LLMs+for+Cost%2C+Speed+%26+Accuracy...;Building+Memory+Systems+for+Long-Context+AI+Apps...;Turning+Raw+Data+into+Intelligent+RAG+Pipelines..." alt="Typing SVG" />
 
 <br/><br/>
